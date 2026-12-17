@@ -23,7 +23,7 @@ Built with Node.js, Express, MongoDB, Mongoose, and JavaScript ES modules.
 
 ## Setup
 
-1. Open the `Task-3-Restaurant-Management` folder in your terminal.
+1. Open the repository root directory in your terminal.
 2. Install dependencies:
 
    ```bash
