@@ -1,0 +1,1 @@
+import mongoose from"mongoose";const schema=new mongoose.Schema({name:{type:String,required:true,trim:true},menuItem:{type:mongoose.Schema.Types.ObjectId,ref:"MenuItem",required:true,unique:true},quantity:{type:Number,required:true,min:0,default:0}},{timestamps:true});export const InventoryItem=mongoose.model("InventoryItem",schema);
